@@ -2,12 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
-<title>NexusShop — Discover your next favourite</title>
+<title>NexusShop — Discover your favourite</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
-:root{--ink:#171a20;--muted:#777d87;--paper:#f7f6f2;--line:#e9e7e1;--brand:#d65b43;--brand2:#b84430;--shadow:0 14px 44px #191e2312;--max:1220px}
+:root{--ink:#171a20;--muted:#777d87;
+--paper:#f7f6f2;--line:#e9e7e1;
+--brand:#d65b43;--brand2:#b84430;
+--shadow:0 14px 44px #191e2312;--max:1220px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{cursor:pointer}img{display:block;max-width:100%}.container{width:min(var(--max),calc(100% - 48px));margin:auto}
 .announcement{background:linear-gradient(110deg,#211b1a,#3b201e 52%,#211b1a);color:white;text-align:center;padding:17px 14px 15px;display:flex;flex-direction:column;align-items:center;gap:3px;letter-spacing:.04em}.offer-kicker{font-size:9px;font-weight:800;letter-spacing:.2em;color:#f6c7a1}.offer-headline{font:800 clamp(29px,5vw,48px)/1.05 Manrope,sans-serif;letter-spacing:-1.8px;color:#fff}.offer-headline span{color:#ffd17d;text-shadow:0 2px 18px #ffb44c45}.offer-cta{display:inline-flex;align-items:center;gap:8px;margin-top:5px;padding:8px 16px;border-radius:22px;background:#f0785f;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em}.offer-cta:hover{background:#dc6049}.offer-fineprint{font-size:9px;color:#ffffffb8;letter-spacing:.02em}
 header{position:sticky;top:0;z-index:20;background:#f7f6f2e8;backdrop-filter:blur(18px);border-bottom:1px solid #171a2010}.header{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:10px;font:800 23px Manrope,sans-serif;letter-spacing:-1px;white-space:nowrap}.brand i{background:var(--brand);color:white;border-radius:12px;width:34px;height:34px;display:grid;place-items:center;font-size:15px}.brand em{font-style:normal;color:var(--brand)}nav{display:flex;gap:27px;font-size:12px;font-weight:700;color:#69717a}nav a:hover{color:var(--brand)}.tools{display:flex;align-items:center;gap:9px}.search{height:41px;width:210px;background:white;border:1px solid var(--line);border-radius:25px;display:flex;align-items:center;padding:0 14px;gap:8px;color:#9298a0}.search input{width:100%;border:0;outline:0;background:transparent;font-size:11px}.icon-btn{width:41px;height:41px;border:1px solid var(--line);border-radius:50%;background:white;display:grid;place-items:center;position:relative}.icon-btn:hover{background:var(--ink);color:white}.count{position:absolute;right:-3px;top:-4px;min-width:18px;height:18px;border-radius:20px;background:var(--brand);color:white;font-size:10px;font-weight:800;display:grid;place-items:center;padding:0 4px}.menu{display:none}
