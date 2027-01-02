@@ -65,6 +65,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
 </style>
+<link rel="stylesheet" href="design-refresh.css">
 </head>
 <body>
 <div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>70% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order · Limited-time welcome offer</span></div>
